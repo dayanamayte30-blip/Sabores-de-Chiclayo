@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Los tesoros gastronómicos de Chiclayo: historias, ingredientes y tradiciones de Lambayeque." />
+    <title>Sabores de Chiclayo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+    <header class="site-header" id="inicio">
+      <a class="brand" href="#inicio" aria-label="Ir al inicio">
+        <span class="brand-mark">SC</span>
+        <span>Sabores de Chiclayo</span>
+      </a>
+      <nav aria-label="Navegación principal">
+        <a href="#menu">El menú</a>
+        <a href="#legado">El legado</a>
+      </nav>
+      <div class="credits-wrap">
+        <button class="credits-button" id="creditsButton" aria-expanded="false" aria-controls="creditsPanel">Créditos <span>+</span></button>
+        <div class="credits-panel" id="creditsPanel" hidden>
+          <p>Una mirada estudiantil a la cocina que nos identifica.</p>
+          <ul>
+            <li>Colina Bances, Lucero</li>
+            <li>Eneque Angeles, Ariana</li>
+            <li>Eneque Gonzales, Katerin</li>
+            <li>Flores de la Piedra, Thayra</li>
+            <li>Gonzales Guerrero, Jamilet</li>
+            <li>Gutierrez Vallejos, Dayana</li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <main id="portal">
+      <section class="hero" aria-label="Introducción">
+        <div class="hero-image" id="heroImage"></div>
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="eyebrow light">Lambayeque, Perú <span></span> Recetario vivo</p>
+          <h1>La historia se<br /><em>saborea.</em></h1>
+          <p class="hero-copy">Explora la historia viva a través de nuestra gastronomía: cinco recetas que conservan el ritmo del mar, la tierra y la memoria norteña.</p>
+          <a class="button button-light" href="#menu">Conoce los platos <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-caption"><span class="pulse"></span> Pimentel · sabores de la costa norte</div>
+      </section>
+
+      <section class="intro" id="menu">
+        <div>
+          <p class="eyebrow">01 — El menú del día</p>
+          <h2>Cinco tesoros<br />para descubrir lento.</h2>
+        </div>
+        <p class="intro-text">Cada preparación guarda una geografía: caletas, chacras, mercados y cocinas familiares. Elige un plato y entra a su historia.</p>
+      </section>
+
+      <section class="dish-grid" aria-label="Platos tradicionales" id="dishGrid"></section>
+
+      <section class="legacy" id="legado">
+        <div class="legacy-copy">
+          <p class="eyebrow light">02 — Cocina con raíz</p>
+          <h2>El ingrediente que une todas las mesas: <em>la memoria.</em></h2>
+          <p>Del zapallo loche a la chicha de jora, la gastronomía chiclayana conserva técnicas ancestrales y pone en valor los productos de su territorio.</p>
+        </div>
+        <div class="legacy-stat"><strong>5</strong><span>platos<br />con historia</span></div>
+      </section>
+    </main>
+
+    <section class="dish-view" id="dishView" aria-live="polite" aria-hidden="true">
+      <button class="back-button" id="backButton" aria-label="Volver al menú"><span>←</span> Volver al menú</button>
+      <div class="dish-photo" id="dishPhoto"><div class="dish-photo-overlay"></div><div class="photo-label" id="photoLabel"></div></div>
+      <article class="dish-detail">
+        <p class="eyebrow" id="detailKicker"></p>
+        <h2 id="detailTitle"></h2>
+        <p class="detail-lede" id="detailLede"></p>
+        <div class="tabs" role="tablist" aria-label="Información del plato">
+          <button class="tab active" role="tab" aria-selected="true" data-tab="origin">Historia</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="ingredients">Ingredientes</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="steps">Preparación</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="facts">Datos clave</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="nutrition">Nutrición</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="curiosity">Dato curioso</button>
+        </div>
+        <div class="tab-content" id="tabContent"></div>
+      </article>
+    </section>
+
+    <footer>
+      <span>Sabores de Chiclayo</span>
+      <span>Investigación y diseño de contenido · 2026</span>
+      <a href="#inicio">Volver arriba ↑</a>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
